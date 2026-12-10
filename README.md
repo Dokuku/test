@@ -153,6 +153,7 @@ $$Z = 1.2 \cdot X_1 + 1.4 \cdot X_2 + 3.3 \cdot X_3 + 0.6 \cdot X_4 + 1.0 \cdot 
   - Лучшее качество авторы получили на данных только за год до оценки. Добавление второго и третьего года предыдущей истории в их постановке прогноз не улучшило.
  
 **Источник:** Zoričák M., Gnip P., Drotár P., Gazda V. Bankruptcy prediction for small- and medium-sized companies using severely imbalanced datasets // Economic Modelling. 2020. Vol. 84. P. 165–176. https://doi.org/10.1016/j.econmod.2019.04.003
+
 **Описание датасета:** Drotár P. и др. Small- and medium-enterprises bankruptcy dataset // Data in Brief. 2019. Vol. 25. https://pmc.ncbi.nlm.nih.gov/articles/PMC6706765/
 
 
